@@ -1,0 +1,36 @@
+{
+  "name": "DALUMX",
+  "city": "Ciudad de México",
+  "email": "contacto@dalumx.mx",
+  "whatsappNumber": "5215500000000",
+  "whatsappMessage": "Hola, me interesa una consultoría gratuita con DALUMX.",
+  "nav": [
+    { "label": "Inicio", "href": "#inicio" },
+    { "label": "Servicios", "href": "#servicios" },
+    { "label": "Por qué DALUMX", "href": "#por-que-dalumx" },
+    { "label": "Sobre nosotros", "href": "#sobre-nosotros" },
+    { "label": "Contacto", "href": "#contacto" }
+  ],
+  "why": [
+    {
+      "icon": "user-check",
+      "title": "Un solo punto de contacto",
+      "description": "No pierdas tiempo coordinando proveedores. DALUMX es tu único interlocutor de principio a fin."
+    },
+    {
+      "icon": "network",
+      "title": "Red de especialistas activada según complejidad",
+      "description": "Activamos a especialistas freelance solo cuando el proyecto lo requiere, sin inflar costos."
+    },
+    {
+      "icon": "shield-check",
+      "title": "Experiencia en instituciones financieras",
+      "description": "Trayectoria en sectores con altos estándares de seguridad, calidad y cumplimiento."
+    },
+    {
+      "icon": "target",
+      "title": "Enfoque práctico orientado a resultados",
+      "description": "Cada solución se diseña con un objetivo de negocio claro y medible desde el día uno."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-white text-primary-900 font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-bold tracking-tight text-primary-950;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-container px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-500 focus-visible:ring-offset-2;
+  }
+
+  .btn-accent {
+    @apply btn bg-accent-500 text-white shadow-card hover:-translate-y-0.5 hover:bg-accent-600 hover:shadow-card-hover;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-primary-200 bg-white text-primary-800 hover:border-primary-400 hover:bg-primary-50;
+  }
+
+  .btn-white {
+    @apply btn bg-white text-primary-900 shadow-card hover:-translate-y-0.5 hover:bg-primary-50 hover:shadow-card-hover;
+  }
+
+  .section {
+    @apply py-16 sm:py-24;
+  }
+
+  .eyebrow {
+    @apply mb-3 inline-block text-xs font-semibold uppercase tracking-widest text-accent-600;
+  }
+
+  .section-title {
+    @apply text-3xl sm:text-4xl lg:text-5xl;
+  }
+
+  .section-subtitle {
+    @apply mx-auto mt-4 max-w-2xl text-base text-primary-600 sm:text-lg;
+  }
+
+  .card {
+    @apply rounded-2xl bg-white shadow-card transition-all duration-200;
+  }
+}

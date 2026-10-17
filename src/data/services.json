@@ -1,0 +1,31 @@
+{
+  "title": "Servicios",
+  "eyebrow": "Qué hacemos",
+  "description": "Soluciones tecnológicas a la medida para digitalizar tu negocio sin complicaciones.",
+  "services": [
+    {
+      "id": "landing-pages",
+      "icon": "globe",
+      "title": "Landing pages y sitios web",
+      "description": "Diseño y desarrollo de sitios web optimizados para conversión y SEO. Experiencia comprobada en HTML, hosting en IONOS y estrategias de SEO. Para proyectos de mayor complejidad, se coordina con un freelancer frontend especializado."
+    },
+    {
+      "id": "chatbots-ia",
+      "icon": "bot",
+      "title": "Chatbots y agentes con IA",
+      "description": "Implementación de asistentes virtuales y agentes de IA que automatizan atención a clientes y procesos internos. Experiencia con Agentforce (Salesforce) e integración de APIs. DALUMX lidera la consultoría estratégica y coordina la implementación técnica."
+    },
+    {
+      "id": "power-bi",
+      "icon": "bar-chart",
+      "title": "Dashboards y reportes con Power BI",
+      "description": "Transformación de datos en tableros claros y accionables. Certificación oficial en Power BI. Para datos complejos se suma el apoyo puntual de un analista de datos."
+    },
+    {
+      "id": "ecommerce",
+      "icon": "shopping-cart",
+      "title": "E-commerce y tiendas digitales",
+      "description": "Estrategia y puesta en marcha de tiendas en línea, incluyendo modelos B2B (experiencia directa vía DALUMX). Se define la estrategia y se coordina la implementación técnica."
+    }
+  ]
+}
