@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dalumx | Tecnología e IA al servicio de tu negocio</title>
+    <!-- Fuente similar a la de la imagen -->
+    <link href="DALUMX logo.png" rel="stylesheet">
+    <!-- Iconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navegación -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="DALUMX logo.png" alt="dalumx Logo" class="logo-img" style="width: 10%; "> <!-- Reemplaza con la URL real de tu logo -->
+                <span class="logo-text">dalumx</span>
+            </div>
+            <nav class="nav" id="nav">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#cursos">Cursos Gratis</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#membresia">Membresía</a></li>
+                    <li><a href="#mentorias">Mentorías</a></li>
+                    <li><a href="#contacto" class="btn-nav">Acceso Clientes</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Banner Principal) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">SOLUCIONES IT · IA</span>
+                <h1>Tecnología e IA al servicio de tu negocio</h1>
+                <p>Transforma tu carrera y tu empresa con nuestros programas de desarrollo, automatización y mentorías personalizadas.</p>
+                <div class="hero-buttons">
+                    <a href="#cursos" class="btn btn-primary">Quiero mi curso gratis</a>
+                    <a href="#membresia" class="btn btn-secondary">Ver Membresías</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Representación visual de los servicios con el logo -->
+                <div class="tech-circle">
+                    <i class="fas fa-code"></i>
+                    <i class="fas fa-robot"></i>
+                    <i class="fas fa-chart-line"></i>
+                    <i class="fas fa-users"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cursos Gratis -->
+    <section id="cursos" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Inicia tu camino tecnológico <span class="highlight">Gratis</span></h2>
+                <p>Aprende las bases de las herramientas más demandadas del mercado.</p>
+            </div>
+            <div class="grid-cards">
+                <div class="card">
+                    <i class="fab fa-python card-icon"></i>
+                    <h3>Python</h3>
+                    <p>Desde cero hasta análisis de datos.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fab fa-js card-icon"></i>
+                    <h3>JavaScript</h3>
+                    <p>Desarrollo web moderno e interactivo.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-database card-icon"></i>
+                    <h3>Ciencia de Datos</h3>
+                    <p>Análisis y visualización de datos.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-pie card-icon"></i>
+                    <h3>Power BI</h3>
+                    <p>Dashboards profesionales y toma de decisiones.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-file-excel card-icon"></i>
+                    <h3>Excel</h3>
+                    <p>Automatización y análisis avanzado.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-brain card-icon"></i>
+                    <h3>Soft Skills & Liderazgo</h3>
+                    <p>Habilidades blandas para el éxito profesional.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-tasks card-icon"></i>
+                    <h3>Metodologías Ágiles</h3>
+                    <p>Scrum, Kanban y gestión de proyectos.</p>
+                    <a href="#" class="btn btn-outline" onclick="alert('Curso Grabado - Inscripción abierta')">Inscribirme</a>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chalkboard-teacher card-icon"></i>
+                    <h3>Mentorías en Tecnología</h3>
+                    <p>Sesiones personalizadas con expertos.</p>
+                    <a href="#mentorias" class="btn btn-outline">Ver más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios (Implementaciones y Automatizaciones) -->
+    <section id="servicios" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Servicios Profesionales para tu Negocio</h2>
+                <p>Llevamos tu empresa al siguiente nivel con tecnología de punta.</p>
+            </div>
+            <div class="grid-services">
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Implementaciones de Software</h3>
+                    <p>Desarrollamos a medida: CRM, ERP, aplicaciones web y móviles.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Automatizaciones de Procesos</h3>
+                    <p>Optimiza tus flujos de trabajo con scripts y bots inteligentes.</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Creación de Landing Pages</h3>
+                    <p>Páginas de aterrizaje optimizadas para conversión y ventas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Membresía VIP (Cobro) -->
+    <section id="membresia" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Membresía <span class="highlight">dalumx VIP</span></h2>
+                <p>Accede a contenido exclusivo, sesiones 1 a 1 y materiales descargables.</p>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Plan Mentora Elite</h3>
+                    <div class="price">$99<span>/mes</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check-circle"></i> Acceso a todos los cursos grabados</li>
+                    <li><i class="fas fa-check-circle"></i> Sesiones de mentoría 1 a 1 (2 al mes)</li>
+                    <li><i class="fas fa-check-circle"></i> Material descargable (Plantillas, Código)</li>
+                    <li><i class="fas fa-check-circle"></i> Comunidad Privada de Discord</li>
+                    <li><i class="fas fa-check-circle"></i> Certificados de finalización</li>
+                </ul>
+                <button class="btn btn-primary btn-full" onclick="pagarMembresia()">Suscribirme Ahora</button>
+                <p class="secure-text"><i class="fas fa-lock"></i> Pago seguro con Stripe o PayPal</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Alumnas / Mentorías -->
+    <section id="mentorias" class="section-padding bg-purple">
+        <div class="container">
+            <div class="section-title text-white">
+                <h2>Mentorías para Alumnas</h2>
+                <p>Un espacio seguro y profesional para impulsar tu carrera tecnológica.</p>
+            </div>
+            <div class="mentoria-container">
+                <div class="mentoria-text">
+                    <h3>¿Por qué unirte a nuestras mentorías?</h3>
+                    <ul>
+                        <li><i class="fas fa-star"></i> Acompañamiento personalizado</li>
+                        <li><i class="fas fa-star"></i> Guía en proyectos reales</li>
+                        <li><i class="fas fa-star"></i> Preparación para entrevistas técnicas</li>
+                        <li><i class="fas fa-star"></i> Networking con otras mujeres en tech</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-white">Agendar Entrevista</a>
+                </div>
+                <div class="mentoria-image">
+                    <i class="fas fa-female fa-5x"></i> <!-- Icono representativo -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <img src="https://i.ibb.co/6P0y0yY/dalumx-logo.png" alt="dalumx" style="height:40px; margin-bottom:10px;">
+                <p>Soluciones IT · IA</p>
+                <p>dalumx.mx</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#membresia">Membresía</a>
+            </div>
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 dalumx. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
